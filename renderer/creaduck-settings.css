@@ -1,0 +1,53 @@
+/* CreaDuckKit 1.7.0 设置页样式（和 EVERYAI 设计稿 1.0 同一套 token，深浅色自适应）
+   所有选择器都以 .cdk 开头、类名都带 cdk- 前缀，并重置按钮的常见属性：宿主自己的 button / .empty 等样式不会再串进来，宿主不用再写覆盖。 */
+.cdk { --paper:#fff; --ink:#1C1C2B; --muted:#68697C; --edge:#E5E6EF; --soft:#F6F6FA; --action:#6546E9;
+  --cheap:#007D60; --balanced:#6546E9; --quality:#C2620F; --warn:#C2620F;
+  font: 13px/1.45 -apple-system, BlinkMacSystemFont, "PingFang SC", "Segoe UI", sans-serif; color: var(--ink); }
+@media (prefers-color-scheme: dark) { .cdk { --paper:#1C1C26; --ink:#FCFBFF; --muted:#ADB5C8; --edge:#393946; --soft:#272834;
+  --action:#7151E4; --cheap:#5ADDB6; --balanced:#BAAEFF; --quality:#FFC481; --warn:#FFC481; } }
+.cdk * { box-sizing: border-box; }
+/* 按钮统一重置（宿主常给 button 加 min-height、居中、白底、hover 滤镜、按下缩放） */
+.cdk .cdk-card button { margin: 0; min-height: 0; min-width: 0; gap: 0; line-height: 1.3; letter-spacing: normal; text-transform: none;
+  filter: none; transform: none; transition: background-color .12s, color .12s; box-shadow: none; font: inherit; color: var(--ink); cursor: pointer; }
+
+/* 分组标题：序号是实心小圆 */
+.cdk .cdk-h { margin: 18px 4px 6px; font-weight: 600; font-size: 13px; display: flex; gap: 8px; align-items: center; }
+.cdk .cdk-h .n { display: inline-flex; align-items: center; justify-content: center; flex: none; width: 20px; height: 20px; border-radius: 50%;
+  background: var(--action); color: #fff; font-size: 12px; font-weight: 700; line-height: 1; }
+.cdk .cdk-card { background: var(--soft); border-radius: 12px; padding: 4px 12px; }
+.cdk .cdk-row { display: flex; align-items: center; gap: 6px; padding: 8px 0; border-top: 1px solid var(--edge); min-height: 40px; }
+.cdk .cdk-row:first-child { border-top: 0; }
+.cdk .cdk-row .lbl { width: 84px; flex: none; color: var(--muted); font-size: 12px; font-weight: 500; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.cdk .cdk-row .grow { flex: 1; }
+.cdk .cdk-note { color: var(--muted); font-size: 11.5px; padding: 2px 0 8px; }
+.cdk .cdk-warn { color: var(--warn); }
+
+.cdk .cdk-card .cdk-seg { display: inline-flex; background: var(--edge); border-radius: 7px; padding: 2px; gap: 2px; }
+.cdk .cdk-card .cdk-seg button { display: inline-block; border: 0; background: transparent; padding: 4px 12px; border-radius: 5px; white-space: nowrap; }
+.cdk .cdk-card .cdk-seg button.on { background: var(--paper); box-shadow: 0 1px 2px rgba(0,0,0,.12); font-weight: 600; }
+.cdk .cdk-card .cdk-btn { display: inline-block; border: 0; background: var(--edge); padding: 5px 12px; border-radius: 7px; white-space: nowrap; }
+.cdk .cdk-card .cdk-btn.primary { background: var(--action); color: #fff; width: 100%; padding: 9px; font-weight: 600; font-size: 14px; }
+.cdk .cdk-card .cdk-btn.danger { color: #C63845; }
+
+/* 模型按钮：三列等宽；模型名最多两行，不再截半；同一行的按钮一样高 */
+.cdk .cdk-card .cdk-row:has(.cdk-chip) { align-items: stretch; padding-top: 10px; }
+.cdk .cdk-card .cdk-row:has(.cdk-chip) .lbl { align-self: center; }
+.cdk .cdk-card .cdk-chip { position: relative; flex: 1 1 0; min-width: 0; min-height: 36px; height: auto; border: 1px solid var(--edge); background: var(--paper);
+  border-radius: 8px; padding: 4px 8px; text-align: left; display: flex; flex-direction: column; justify-content: center; align-items: stretch; }
+.cdk .cdk-card .cdk-chip:hover { border-color: color-mix(in srgb, var(--action) 45%, var(--edge)); }
+.cdk .cdk-card .cdk-chip.cdk-gap { visibility: hidden; padding: 0; min-height: 0; }
+.cdk .cdk-card .cdk-chip .k { font-size: 10.5px; font-weight: 600; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.cdk .cdk-card .cdk-chip .m { font-size: 11.5px; font-weight: 500; line-height: 1.25; overflow-wrap: anywhere; white-space: normal; word-break: normal;
+  display: -webkit-box; -webkit-line-clamp: 3; -webkit-box-orient: vertical; overflow: hidden; }
+.cdk .cdk-card .cdk-chip .k.cheap { color: var(--cheap); } .cdk .cdk-card .cdk-chip .k.balanced { color: var(--balanced); } .cdk .cdk-card .cdk-chip .k.quality { color: var(--quality); }
+.cdk .cdk-card .cdk-chip.on { background: var(--action); border-color: transparent; color: #fff; }
+.cdk .cdk-card .cdk-chip.on .k { color: rgba(255,255,255,.9); }
+/* 「★ 推荐」角标骑在按钮上边框右侧，不占文字的位置 */
+.cdk .cdk-card .cdk-chip .rec { position: absolute; top: -8px; right: 6px; font-size: 9.5px; font-weight: 600; line-height: 1; padding: 2px 6px; border-radius: 99px;
+  color: #fff; background: var(--action); white-space: nowrap; box-shadow: 0 0 0 2px var(--soft); }
+.cdk .cdk-card .cdk-chip.on .rec { color: var(--action); background: #fff; }
+
+.cdk .cdk-card select, .cdk .cdk-card input { margin: 0; min-height: 30px; font: inherit; color: var(--ink); background: var(--paper); border: 1px solid var(--edge); border-radius: 7px; padding: 5px 8px; }
+.cdk .cdk-card select { max-width: 60%; width: auto; }
+.cdk .cdk-card input { flex: 1; min-width: 0; width: auto; }
+.cdk a { color: var(--action); text-decoration: none; font-size: 12px; }

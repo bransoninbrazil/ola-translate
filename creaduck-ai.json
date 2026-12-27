@@ -1,0 +1,72 @@
+{
+  "version": 1,
+  "app": "com.creaduck.ola",
+  "scannedAt": "2026-12-27T03:48:31.766Z",
+  "ai": [
+    {
+      "need": "chat",
+      "route": "creaduck",
+      "where": [
+        "main.js:463"
+      ],
+      "note": "会议纪要"
+    },
+    {
+      "need": "translate",
+      "route": "creaduck",
+      "where": [
+        "main.js:733"
+      ],
+      "note": "逐句翻译"
+    },
+    {
+      "need": "sttRealtime",
+      "route": "creaduck",
+      "where": [
+        "main.js:617"
+      ],
+      "note": "实时识别，只用 Soniox 的模型，经中转站"
+    }
+  ],
+  "other": [],
+  "audit": {
+    "checkedAt": "2026-12-27T03:50:51.716Z",
+    "ok": true,
+    "needs": [
+      {
+        "need": "chat",
+        "name": "对话 / 文字整理",
+        "cheap": "qwen3.7-flash",
+        "balanced": "qwen3.8-flash",
+        "quality": "qwen4-max",
+        "default": "qwen3.8-flash",
+        "models": 23,
+        "level": "ok",
+        "missing": false
+      },
+      {
+        "need": "translate",
+        "name": "翻译",
+        "cheap": "qwen3.7-flash",
+        "balanced": "qwen3.8-flash",
+        "quality": "qwen4-max",
+        "default": "qwen3.8-flash",
+        "models": 23,
+        "level": "ok",
+        "missing": false
+      },
+      {
+        "need": "sttRealtime",
+        "name": "实时语音识别",
+        "cheap": "deepgram-nova-3-rt",
+        "balanced": "deepgram-nova-3-multi-rt",
+        "quality": "soniox-stt-rt-v6",
+        "default": "deepgram-nova-3-multi-rt",
+        "models": 3,
+        "level": "ok",
+        "missing": false
+      }
+    ],
+    "missing": []
+  }
+}

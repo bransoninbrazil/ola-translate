@@ -1,0 +1,142 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; style-src 'self' 'unsafe-inline'; script-src 'self'; connect-src 'self' https://ads.gitmefive.com; img-src 'self' https://ads.gitmefive.com; media-src 'self' https://ads.gitmefive.com">
+<title>Olá · 葡语实时翻译</title>
+<link rel="stylesheet" href="creaduck-settings.css">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<div id="app">
+<header id="bar">
+ <div id="grip" title="拖动窗口，点按收起"><span data-pal="0"></span><strong>Olá</strong><i class="vsep"></i><span id="meetingTitle" class="subname" title="点按编辑会议背景">新的会议</span></div>
+ <div id="switch"><button id="columns" data-ico="columns" title="三栏对照"><span>三栏</span></button><button id="chat" data-ico="chat" title="对话模式"><span>对话</span></button></div>
+ <i class="split hideIdle"></i>
+ <button id="btnContext" class="hideIdle" data-ico="context" title="会议背景"><span>背景</span></button>
+ <button id="btnMinutes" class="hideIdle" data-ico="notes" title="生成本次会议纪要"><span>纪要</span></button>
+ <button id="btnHistory" data-ico="recent" title="打开历史记录文件夹"><span class="hist">历史</span></button>
+ <i class="split"></i>
+ <button id="display" title="字号、外观、透明度和清空">Aa</button>
+ <button id="btnSettings" data-ico="gear" title="设置"></button>
+ <button id="btnPin" data-ico="pin" title="窗口置顶"></button>
+ <button id="btnCollapse" data-ico="collapse" title="收起为悬浮条  ⌘J"></button>
+ <button id="btnClose" data-ico="close" title="退出"></button>
+</header>
+<div id="cols-head">
+ <div class="lh" lang="pt-BR"><span data-pal="1"></span>Português</div>
+ <div class="divider" data-i="0" title="拖动调整栏宽"></div>
+ <div class="lh"><span data-pal="2"></span>中文</div>
+ <div class="divider" data-i="1" title="拖动调整栏宽"></div>
+ <div class="lh" lang="en"><span data-pal="3"></span>English</div>
+</div>
+<div id="alert" role="status" hidden><span data-ico="help"></span><span id="issue"></span><button id="repair">去设置</button><button id="dismiss" data-ico="close" title="隐藏提示"></button></div>
+<main id="scroller"><div id="rows"></div><div id="live"></div></main>
+<button id="btnJump" data-ico="arrow" hidden>最新</button>
+<footer>
+ <div id="dock">
+  <div id="face" data-pal="0" title="拖动窗口"></div>
+  <div id="wave" title="实时输入音量" aria-hidden="true"></div>
+  <div id="indicator"><div><span id="dot" class="dot idle"></span><span id="status" role="status">准备就绪</span></div><span class="sub"><time id="duration">00:00</time><span id="cost"></span></span></div>
+  <i class="split"></i>
+  <div class="selectSource"><span data-ico="mic"></span><select id="source" aria-label="收音来源" title="收音来源"><option value="both">通话 + 麦克风</option><option value="system">仅通话声音</option><option value="mic">仅麦克风</option></select><span data-ico="down"></span></div>
+  <i class="split recSplit"></i>
+  <button id="btnRec" data-ico="rec" title="录音"><span>录音</span></button>
+  <button id="dockContext" data-ico="context" title="会议背景"><span>背景</span></button>
+  <div id="ticker" title="点按展开，按住拖动"></div><span id="miniRec" hidden>录音中</span>
+  <button id="miniExpand" title="展开  ⌘J" data-ico="expand"></button>
+  <button id="btnRestart" title="新会议：保存当前内容，清空后马上开始" hidden></button>
+  <button id="btnStart" title="开始翻译  ⌘↩"></button>
+ </div>
+ <span id="latency" title="最近一句的翻译耗时"></span>
+</footer>
+<div id="toast" role="status" hidden></div>
+<section id="viewPanel" class="panel" hidden>
+ <h3>显示与外观<button data-dismiss data-ico="close" title="关闭"></button></h3>
+ <div class="choices"><button data-theme="light">浅色</button><button data-theme="dark">深色</button><button data-theme="auto">跟随系统</button></div>
+ <div class="line"><label>字幕字号</label><button id="btnFontDown">A−</button><strong id="fontValue"></strong><button id="btnFontUp">A+</button></div>
+ <div class="line"><label for="opacity">不透明度</label><input id="opacity" type="range" min="0.4" max="1" step="0.02"><span id="opacityValue"></span></div>
+ <button id="btnClear" data-ico="clear">清空当前字幕 <small>⌘K</small></button>
+</section>
+<section class="panel" id="settings" hidden>
+    <h3>设置<button data-dismiss data-ico="close" title="关闭"></button></h3>
+    <div id="settingsNav" class="choices"><button data-tab="base">服务</button><button data-tab="sound">收音</button><button data-tab="words">词库</button></div><div id="base" class="tab"><div id="cdkSettings"></div>
+    <div class="updRow"><span><b id="appVersion">Olá 翻译</b><span class="hint">新版本只在 gitmefive 商城发布</span></span><span class="updBtns"><button id="btnAbout" type="button">关于</button><button id="btnUpdate" type="button">检查更新</button></span></div>
+    </div><div id="sound" class="tab" hidden><div class="langsRow">
+      <span>识别语言</span>
+      <label class="check"><input type="checkbox" class="sttLang" value="pt" /> 葡语</label>
+      <label class="check"><input type="checkbox" class="sttLang" value="zh" /> 中文</label>
+      <label class="check"><input type="checkbox" class="sttLang" value="en" /> English</label>
+      <label class="check" title="打开后只在勾选的语言里识别，不会把葡语认成英文"><input type="checkbox" id="sttStrict" /> 只认这些</label>
+    </div>
+    <div class="langsRow">
+      <span>说话人的名字和语言只用于当前这场会议</span><span class="spacer"></span><button id="btnSpkReset">清除本场说话人设置</button>
+    </div>
+    <label>麦克风设备 <select id="micDeviceId"></select></label>
+    <label>断句停顿（毫秒，越大句子越完整；最少按 1500 算）<input id="endpointingMs" type="number" min="100" max="2000" step="50" /></label>
+    <label class="check"><input id="saveLog" type="checkbox" /> 自动保存记录</label>
+    <div class="vrow logdir">
+      <span id="logDirPath" class="logpath">文稿/Olá 翻译记录</span>
+      <button id="btnLogDir">更改…</button>
+      <button id="btnLogDirReset" hidden>恢复默认</button>
+    </div>
+    </div><div id="words" class="tab" hidden><label>关键词（提高人名/公司/术语识别率，逗号分隔）<textarea id="keyterms" rows="2" placeholder="Lisboa, workshop, cronograma"></textarea></label>
+    <div class="vocab">
+      <div class="vrow">
+        <label class="check"><input id="vocabEnabled" type="checkbox" /> 我的词库</label>
+        <span id="vocabInfo">未导入</span>
+      </div>
+      <div class="vrow">
+        <button id="btnVocabSogou" class="primary">一键读取本机搜狗词库</button>
+        <button id="btnVocabImport">导入文件…</button>
+        <button id="btnVocabClear">清空</button>
+      </div>
+      <div id="vocabMsg" class="hint"></div>
+    </div>
+    <label>翻译术语表（每行：葡语=中文=English）<textarea id="glossary" rows="3" placeholder="orçamento=报价=quote&#10;prazo=工期=deadline"></textarea></label>
+    </div>
+    <div id="adSettings" hidden></div>
+    <div class="btns sticky">
+      <button id="btnLogs">打开记录文件夹</button>
+      <button id="btnPrivacy">系统隐私设置</button>
+      <span class="spacer"></span>
+      <button id="btnSave" class="primary">保存</button>
+    </div>
+  </section>
+
+  <section class="panel" id="contextPanel" hidden>
+    <h3>会议背景<button data-dismiss data-ico="close" title="关闭"></button></h3>
+    <p class="hint">写下这场会的主题、参会人和身份、公司/产品名、行业专业词，以及容易听错的词。翻译会马上参考这些；语音识别在下次点「开始」时生效。</p>
+    <textarea id="meetingContext" rows="9" placeholder="例：讨论新产品发布会的安排。Maria 负责场地，产品名保留原文。"></textarea>
+    <div class="btns">
+      <button id="btnContextClear">清空</button>
+      <span class="spacer"></span>
+      <button id="btnContextSave" class="primary">保存</button>
+    </div>
+  </section>
+
+  <div class="panel" id="spkPop" hidden>
+    <h3>说话人<button data-dismiss data-ico="close" title="关闭"></button></h3><input id="spkName" placeholder="名字" />
+    <div class="hint">会说的语言（按点的顺序，① 是第一母语）</div>
+    <div class="langs">
+      <button class="lang" data-lang="pt"><span class="n"></span>葡语</button>
+      <button class="lang" data-lang="zh"><span class="n"></span>中文</button>
+      <button class="lang" data-lang="en"><span class="n"></span>English</button>
+    </div>
+    <div class="btns"><span class="spacer"></span><button id="spkCancel">取消</button><button id="spkSave" class="primary">保存</button></div>
+  </div>
+
+  
+<section class="panel" id="minutesPanel" hidden>
+ <h3><span>会议纪要<em class="badge">AI 生成</em></span><button data-dismiss data-ico="close" title="关闭"></button></h3>
+ <div id="minutesBody" class="md"></div>
+ <div class="btns sticky"><button id="minutesCopy" data-ico="copy">复制纪要</button><span class="spacer"></span><button id="minutesOpen" class="primary" data-ico="arrow">打开纪要文件</button></div>
+</section>
+<section class="panel" id="confirmPanel" hidden><h3 id="confirmTitle">清空当前字幕？</h3><p class="hint" id="confirmText"></p><div class="btns"><button data-dismiss>取消</button><button class="danger" id="acceptClear">确定清空</button></div></section>
+</div>
+<script src="marks.js"></script>
+<script src="creaduck-settings.js"></script>
+<script src="adslot.js"></script>
+<script src="ola.js"></script>
+<script src="renderer.js"></script>
+</body></html>

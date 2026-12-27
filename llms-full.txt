@@ -1,0 +1,287 @@
+# Olá 翻译
+
+> Olá 翻译是一款免费开源的 Mac 会议翻译软件，实时听写葡萄牙语、中文和英文，把每句话翻译成另外两种语言，还能区分说话人、录音和生成中文会议纪要。需要 Apple 芯片和 macOS 13 或更新版本。
+> English: Olá 翻译 (Olá Translate) is a free, open-source (AGPL-3.0) Mac app for live meeting translation between Portuguese, Chinese, and English, with speaker labels, recording, and AI meeting minutes in Chinese. It requires Apple silicon and macOS 13 or later.
+
+本文件把 README、使用教程、常见问题和更新记录合在一起，方便 AI 一次读完。对应 0.5.19 版，更新于 2026-12-27。
+
+---
+
+来源：https://github.com/bransoninbrazil/ola-translate/blob/main/README.md
+
+## Olá 翻译
+
+Olá 翻译是一款免费开源的 Mac 会议翻译软件。它实时听写葡萄牙语、中文和英文，把每句话翻译成另外两种语言，三种文字逐句对齐，还能录音和生成会议纪要。
+
+- **适合谁**：在葡语、中文、英文之间开会或通话的人，线上线下都能用。
+- **系统要求**：Apple 芯片的 Mac，macOS 13 或更新版本。要听通话里对方的声音，请用 macOS 14.2 或更新版本。
+- **当前版本**：0.5.19。界面为简体中文。
+- **费用**：软件免费。语音识别要登录 CreaDuck 账号并使用积分；翻译和会议纪要默认也用积分，可以换成自己的服务商。
+- **许可**：源代码以 AGPL-3.0 公开，附加的署名要求见 [NOTICE](https://github.com/bransoninbrazil/ola-translate/blob/main/NOTICE)。
+- **开发者**：gitmefive。
+
+### 下载和安装
+
+1. 到 [Releases](https://github.com/bransoninbrazil/ola-translate/releases/latest) 下载 dmg 安装包。
+2. 打开 dmg，把“Ola 翻译”拖进“应用程序”，再从“应用程序”里打开。
+3. 安装包没有 Apple 开发者签名和公证。第一次打开如果被 macOS 拦住，请到“系统设置 > 隐私与安全性”里点“仍要打开”。
+
+| 版本 | 大小 | SHA-256 |
+|---|---|---|
+| 0.5.19 | 131,974,462 字节 | `0a86df670bf27902bf60d1af6222c967afbafb09906b5a3ad9c764ebfc533f72` |
+
+也可以[从源码编译](https://github.com/bransoninbrazil/ola-translate/blob/main/docs/DEVELOPMENT.md)。
+
+### 能做什么
+
+- **三语对照**：葡语、中文、英文混着说都能识别，原话和两种译文排在一起，也可以换成对话样式。
+- **两路收音**：同时听通话里对方的声音和自己的麦克风，也可以只听一路。
+- **区分说话人**：自动编号，可以改名字，也可以指定这个人会说哪几种语言。
+- **会议背景、关键词和术语表**：提前写好主题、人名和固定译法，识别和翻译会参考。
+- **会议纪要**：把这次的对话整理成中文纪要，包含要点、决定和待办表格。
+- **录音和文字记录**：保存在自己的电脑上，文件夹可以改。
+- **悬浮条**：按 ⌘J 收成一条细栏，只看最新一句，翻译不停。
+
+第一次使用请看[使用教程](https://github.com/bransoninbrazil/ola-translate/blob/main/docs/TUTORIAL.md)。
+
+### 使用前要知道
+
+- 语音会发给 CreaDuck 中转站和语音识别供应商，文字会发给你选的翻译服务。没有网络时不能识别和翻译。
+- 录音或转写别人说的话之前，请先告诉在场的人并征得同意。
+- 译文和纪要由 AI 生成，可能有错。金额、日期和合同内容请再核对。
+
+### 说明文件
+
+| 文件 | 给谁看 |
+|---|---|
+| [使用教程](https://github.com/bransoninbrazil/ola-translate/blob/main/docs/TUTORIAL.md) | 第一次使用的人 |
+| [常见问题](https://github.com/bransoninbrazil/ola-translate/blob/main/docs/FAQ.md) | 遇到问题，或想先了解费用、权限和隐私的人 |
+| [更新记录](https://github.com/bransoninbrazil/ola-translate/blob/main/CHANGELOG.md) | 想知道每个版本改了什么的人 |
+| [llms.txt](https://github.com/bransoninbrazil/ola-translate/blob/main/llms.txt) | AI 助手和 AI 搜索，集中列出准确信息 |
+| [llms-full.txt](https://github.com/bransoninbrazil/ola-translate/blob/main/llms-full.txt) | AI 助手，全部说明合成一个文件 |
+| [AGENTS.md](https://github.com/bransoninbrazil/ola-translate/blob/main/AGENTS.md) | 帮忙改代码的 AI |
+| [开发说明](https://github.com/bransoninbrazil/ola-translate/blob/main/docs/DEVELOPMENT.md) | 编译和修改代码的人 |
+
+### In English
+
+Olá 翻译 (Olá Translate) is a free, open-source (AGPL-3.0) Mac app for live meeting translation between Portuguese, Chinese, and English. It transcribes speech in all three languages, translates each sentence into the other two, labels speakers, records audio, and writes meeting minutes in Chinese. It requires an Apple silicon Mac with macOS 13 or later; capturing call audio needs macOS 14.2 or later. Speech recognition requires a CreaDuck account and credits. The interface is in Simplified Chinese.
+
+### 许可
+
+AGPL-3.0，全文见 [LICENSE](https://github.com/bransoninbrazil/ola-translate/blob/main/LICENSE)，署名和名称使用的要求见 [NOTICE](https://github.com/bransoninbrazil/ola-translate/blob/main/NOTICE)。用到的第三方组件：Electron、ws、pinyin-pro，都是 MIT 许可。
+
+联系：business@creaduck.com
+
+---
+
+来源：https://github.com/bransoninbrazil/ola-translate/blob/main/docs/TUTORIAL.md
+
+## Olá 翻译使用教程
+
+适用版本：0.5.19。没找到答案可以看[常见问题](https://github.com/bransoninbrazil/ola-translate/blob/main/docs/FAQ.md)。
+
+### 第一次使用
+
+1. 打开 dmg，把“Ola 翻译”拖进“应用程序”，再从“应用程序”里打开。不要直接在 dmg 里运行。
+2. 如果 macOS 说无法验证开发者，到“系统设置 > 隐私与安全性”，在页面下方点“仍要打开”。
+3. 看过协议后点“同意并开始”。点“退出”就不会使用。
+4. 点右上角的齿轮打开设置，在“服务”里点“一键登录 CreaDuck”。浏览器会打开，登录或注册后点“授权”，再回到 Olá。
+5. 回到主窗口，选好收音来源，点“开始翻译”。
+
+如果已经装了 [CREADUCK-API](https://github.com/bransoninbrazil/creaduck-api-releases)，登录由它管理：在 CREADUCK-API 里登录，Olá 会自动同步。
+
+想先看看效果，可以在主窗口点“先看看示例对话”。示例不收音，也不用积分。
+
+### 打开需要的权限
+
+第一次开始时，macOS 会询问权限：
+
+| 权限 | 用来做什么 | 什么时候需要 |
+|---|---|---|
+| 麦克风 | 听你和现场的人说话 | 选“通话 + 麦克风”或“仅麦克风” |
+| 屏幕与系统录音 | 听电脑播放的声音，例如通话里对方说话 | 选“通话 + 麦克风”或“仅通话声音” |
+
+Olá 只取系统声音，不保存屏幕画面。允许“屏幕与系统录音”后，如果还是听不到，请退出 Olá 再打开一次。
+
+### 选对收音来源
+
+| 场景 | 选哪个 | 建议 |
+|---|---|---|
+| WhatsApp、Zoom、Meet、Teams 等通话 | 通话 + 麦克风 | 戴耳机，免得麦克风把对方的声音再收一遍 |
+| 看视频，或只需要听对方 | 仅通话声音 | 只有一路收音，更省积分 |
+| 当面开会 | 仅麦克风 | 麦克风尽量靠近说话的人 |
+
+听电脑里的声音需要 macOS 14.2 或更新版本。要换麦克风，到“设置 > 收音 > 麦克风设备”里选。
+
+### 看懂翻译窗口
+
+- **三栏**：葡语、中文、英文各一栏。拖动栏间的分隔线可以调宽窄。
+- **对话**：点顶栏的“对话”，换成像聊天一样的样式。
+- **说话人**：每句话前面有彩色标签。两路收音时，电脑里的声音标为“线上”，麦克风标为“现场”。
+- **跟随最新一句**：往上翻看时会暂停，停手约 2 秒后回到最新。点一下某句话可以停在那里，再点一次恢复。
+- **复制**：每句右侧的按钮会复制这句的三种文字。
+- **多人交织讨论**：几个人抢着说时，软件会先收在一起，说完再按人分开翻译。
+
+翻译失败时原文会保留，点那一句旁边的“重试翻译”就行。
+
+### 让识别和翻译更准
+
+**会议背景**：点“背景”，写下主题、参会人、公司名和容易听错的词。翻译会马上参考，语音识别从下次点“开始翻译”时参考。例如：
+
+> 讨论新产品发布会的安排。Maria 负责场地，产品名保留原文。
+
+**关键词**：在“设置 > 词库”里填人名、公司名和产品名，用逗号分开，例如 `Lisboa, workshop, cronograma`。
+
+**术语表**：同一页里每行写一条固定译法，格式是“葡语=中文=English”，例如 `orçamento=报价=quote`。
+
+**我的词库**：装了搜狗输入法的话，可以点“一键读取本机搜狗词库”，以后每次打开会自动同步新词。也能导入搜狗备份 `.bin`、细胞词库 `.scel` 和文本 `.txt`。打开词库后，部分词语会随识别和翻译请求发出去。
+
+**识别语言**：在“设置 > 收音”里只勾会用到的语言，并勾上“只认这些”，可以减少认错语言。
+
+### 设置说话人
+
+点一句话前面的彩色标签，可以：
+
+- 改成真名。
+- 选这个人会说的语言，先点的是第一母语。
+
+名字和语言只用于当前这场会议。点“新会议”、停止后清空字幕，或重新打开 Olá，就会从 1 重新编号。以前保存的记录不变。
+
+### 录音、记录和纪要
+
+- **录音**：点“录音”，所有声音会混在一起存成一个文件。还没开始翻译时点录音，会先开始收音；停止翻译时，录音也一起停。
+- **文字记录**：默认自动保存成 `.md` 文件，在“文稿/Olá 翻译记录”。可以在“设置 > 收音”里换文件夹或关掉。
+- **会议纪要**：点“纪要”，会把这次的对话整理成简体中文纪要。可以复制，也会存成文件。对话特别长时，只整理后面约 15 万字。
+- **历史**：点“历史”打开记录文件夹。
+
+点“停止”以后，“继续翻译”会接着同一场会议；“新会议”会保存当前内容、清空窗口，并马上开始下一场。
+
+### 选择模型和服务商
+
+在“设置 > 服务”里，三步可以分开选：
+
+| 步骤 | 可以用什么 |
+|---|---|
+| 语音识别 | 只能用 CreaDuck，识别模型来自 Soniox |
+| 翻译 | CreaDuck，或自己的服务商 |
+| 会议纪要 | CreaDuck，或自己的服务商 |
+
+用 CreaDuck 时，模型分便宜、均衡、质量几档，拿不准就用默认的。用自己的服务商时，填接口地址、密钥和模型。密钥用系统钥匙串加密后存在本机。
+
+开始前和翻译中，窗口里会显示“每 10 分钟约多少积分”。这是估算，实际以 CreaDuck 账单为准。两路收音按两路计费，收音时没人说话也会扣识别的积分，不用时请点“停止”。
+
+### 悬浮条和快捷键
+
+按 ⌘J 可以把窗口收成一条细栏，只显示最新一句，收音和翻译继续。
+
+| 快捷键 | 作用 |
+|---|---|
+| ⌘↩ | 开始或停止 |
+| ⌘J | 收起或展开 |
+| ⌘K | 清空当前字幕，会先确认 |
+| ⌘+、⌘− | 调整字号 |
+
+快捷键在 Olá 是当前窗口时有效。点顶栏的“Aa”可以换浅色、深色或跟随系统，也能调字号和透明度。图钉决定窗口是否浮在其他窗口上面。
+
+### 更新和卸载
+
+**更新**：在“设置 > 服务”最下面点“检查更新”。装了 CREADUCK-API 会打开它的商城；没装的话，请到 [Releases](https://github.com/bransoninbrazil/ola-translate/releases/latest) 下载新版。
+
+**卸载**：退出 Olá，把“Ola 翻译”拖进废纸篓。设置、密钥和词库还留在“资源库 > Application Support > Ola 翻译”里，记录和录音在“文稿/Olá 翻译记录”，不需要的话请自己删除。
+
+---
+
+来源：https://github.com/bransoninbrazil/ola-translate/blob/main/docs/FAQ.md
+
+## Olá 翻译常见问题
+
+适用版本：0.5.19。一步一步的用法见[使用教程](https://github.com/bransoninbrazil/ola-translate/blob/main/docs/TUTORIAL.md)。
+
+### Olá 翻译是什么？
+
+Olá 翻译是一款免费开源的 Mac 软件，实时听写葡萄牙语、中文和英文，并把每句话翻译成另外两种语言。它还能区分说话人、录音和生成中文会议纪要。
+
+### Olá 翻译收费吗？
+
+软件免费，AI 服务要用积分。语音识别只能用 CreaDuck，按收音时长扣积分。翻译和会议纪要默认也用 CreaDuck，可以换成自己的服务商，费用由那家收取。窗口里会显示每 10 分钟大约多少积分。
+
+### 不登录 CreaDuck 能用吗？
+
+不能翻译。语音识别必须登录 CreaDuck。没登录时可以看示例对话和改设置。
+
+### 需要什么电脑？
+
+需要 Apple 芯片的 Mac 和 macOS 13 或更新版本。要听通话或视频里的声音，请用 macOS 14.2 或更新版本。Intel 芯片的 Mac、Windows 和手机都不支持。
+
+### 支持哪些语言？
+
+支持葡萄牙语、中文和英文三种语言互译，三种混着说也能识别。暂时没有其他语言。译文里的中文是简体，葡语按巴西葡语处理。会议纪要只有简体中文。
+
+### 能翻译 WhatsApp、Zoom、Meet 或 Teams 的通话吗？
+
+能。Olá 翻译听的是电脑播放的声音，不需要在通话软件里装插件，也不会加入会议。收音来源选“通话 + 麦克风”或“仅通话声音”。
+
+### 对方会知道我在用 Olá 翻译吗？
+
+Olá 翻译不会通知对方。录音或转写别人说的话之前，请先告诉在场的人并征得同意，并遵守当地法律。
+
+### 为什么听不到对方的声音？
+
+先确认收音来源不是“仅麦克风”，并且系统是 macOS 14.2 或更新版本。再到“系统设置 > 隐私与安全性 > 屏幕与系统录音”，允许“Ola 翻译”，然后退出重开。
+
+### 为什么要“屏幕与系统录音”权限？
+
+macOS 把录制系统声音和录制屏幕放在同一项权限里。Olá 翻译只用其中的声音，不保存屏幕画面。
+
+### 同一句话为什么出现两次？
+
+多半是没戴耳机，麦克风又收了一遍电脑播放的声音。Olá 翻译会自动去掉大部分重复。戴耳机，或把收音来源改成“仅通话声音”，效果更好。
+
+### 人名和专业词总是听错怎么办？
+
+在“背景”里写清参会人和主题，在“设置 > 词库”里填关键词和术语表。改完后停止，再点“开始翻译”，语音识别才会用上新的背景。
+
+### 录音和文字保存在哪里？
+
+保存在自己的 Mac 上，默认是“文稿/Olá 翻译记录”，可以在“设置 > 收音”里换文件夹。文字记录默认自动保存；录音要自己点“录音”才会存。
+
+### 哪些内容会发到网上？
+
+语音会经 CreaDuck 中转站发给语音识别供应商。原文、前面几句对话、会议背景、关键词、术语表和用到的词库词语会随识别或翻译请求发出。用自己的服务商时，翻译和纪要的内容直接发给那家。CreaDuck 的隐私政策写明，中转站的数据库不保存提示词、回答和音频正文。
+
+### Olá 翻译会读取我的输入法词库吗？
+
+只有点了“一键读取本机搜狗词库”才会读，之后每次打开会同步新词。点“清空”可以删掉已导入的词。
+
+### Olá 翻译有广告吗？
+
+目前没有。软件里带有广告模块，但现在关着，不联网，也不显示广告。
+
+### macOS 拦住不让打开怎么办？
+
+安装包没有 Apple 开发者签名和公证。请到“系统设置 > 隐私与安全性”，在页面下方点“仍要打开”。下载前后可以用 [README](https://github.com/bransoninbrazil/ola-translate/blob/main/README.md) 里的 SHA-256 核对文件。
+
+### 可以改代码或自己发布吗？
+
+可以，要遵守 AGPL-3.0 和 [NOTICE](https://github.com/bransoninbrazil/ola-translate/blob/main/NOTICE) 里的要求：保留原作者署名，标明改过，并换一个名称和图标。编译方法见[开发说明](https://github.com/bransoninbrazil/ola-translate/blob/main/docs/DEVELOPMENT.md)。
+
+---
+
+还有问题，请写信到 business@creaduck.com。
+
+---
+
+来源：https://github.com/bransoninbrazil/ola-translate/blob/main/CHANGELOG.md
+
+## 更新记录
+
+### 0.5.19（2026-12-27）
+
+第一个公开源代码的版本。
+
+- 实时识别葡语、中文和英文，每句话翻译成另外两种语言。
+- 可以同时听通话声音和麦克风，并区分说话人。
+- 支持会议背景、关键词、术语表和搜狗词库。
+- 可以录音、自动保存文字记录、生成中文会议纪要。
+- 登录、语音识别和默认的翻译服务使用 CreaDuck；翻译和会议纪要可以换成自己的服务商。
+- 软件标识改为 `com.creaduck.ola`，源代码地址改为本仓库。编译前的检查不再依赖其他仓库。

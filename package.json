@@ -1,0 +1,72 @@
+{
+  "name": "ola-pt-live",
+  "productName": "Ola 翻译",
+  "version": "0.5.19",
+  "description": "Olá · 葡语实时翻译 · 三语会议字幕",
+  "main": "main.js",
+  "scripts": {
+    "start": "electron .",
+    "check": "node tools/charter-check.js",
+    "predist": "npm run check",
+    "dist": "electron-builder --mac --dir",
+    "predmg": "npm run check",
+    "dmg": "electron-builder --mac dmg"
+  },
+  "dependencies": {
+    "pinyin-pro": "^3.29.5",
+    "ws": "^8.18.0"
+  },
+  "devDependencies": {
+    "electron": "^45.0.0",
+    "electron-builder": "^26.0.0"
+  },
+  "build": {
+    "appId": "com.creaduck.ola",
+    "productName": "Ola 翻译",
+    "mac": {
+      "category": "public.app-category.productivity",
+      "target": [
+        "dir"
+      ],
+      "identity": null,
+      "extendInfo": {
+        "NSMicrophoneUsageDescription": "需要麦克风来听葡萄牙语并实时翻译。",
+        "NSAudioCaptureUsageDescription": "需要系统音频来听通话/会议里对方的声音并实时翻译。",
+        "NSScreenCaptureUsageDescription": "系统音频采集需要此权限。",
+        "CFBundleDisplayName": "Olá 翻译",
+        "CreaDuckKit": "1.13.0",
+        "CreaDuckInduction": "1.1.2",
+        "LSUIElement": true,
+        "CreaDuckCharter": "1.2.2",
+        "CreaDuckCharterSHA256": "f40ef004181503f0e85f8395eff9f0cf7cdf30d66db53ddf3379cbf8a25792b3",
+        "CreaDuckAdslot": "1.2.1"
+      },
+      "icon": "build/icon.icns"
+    },
+    "directories": {
+      "output": "dist"
+    },
+    "files": [
+      "main.js",
+      "preload.js",
+      "lib/**/*",
+      "renderer/**/*",
+      "package.json"
+    ],
+    "protocols": [
+      {
+        "name": "Olá 翻译",
+        "schemes": [
+          "ola"
+        ]
+      }
+    ],
+    "extraResources": [
+      "charter.json",
+      "legal/**/*",
+      "LICENSE",
+      "NOTICE"
+    ]
+  },
+  "charterSha256": "f40ef004181503f0e85f8395eff9f0cf7cdf30d66db53ddf3379cbf8a25792b3"
+}

@@ -1,0 +1,19 @@
+cff-version: 1.2.0
+message: "If you use or write about this software, please cite it as below."
+type: software
+title: "Olá 翻译"
+abstract: "Olá 翻译 (Olá Translate) is a free, open-source (AGPL-3.0) Mac app for live meeting translation between Portuguese, Chinese, and English, with speaker labels, recording, and AI meeting minutes in Chinese. It requires Apple silicon and macOS 13 or later."
+authors:
+  - name: "gitmefive"
+version: "0.5.19"
+date-released: 2026-12-27
+license: AGPL-3.0
+repository-code: "https://github.com/bransoninbrazil/ola-translate"
+keywords:
+  - "macos"
+  - "electron"
+  - "live-translation"
+  - "speech-to-text"
+  - "meeting-minutes"
+  - "portuguese"
+  - "chinese"

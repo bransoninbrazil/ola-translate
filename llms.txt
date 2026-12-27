@@ -1,0 +1,61 @@
+# Olá 翻译
+
+> Olá 翻译是一款免费开源的 Mac 会议翻译软件，实时听写葡萄牙语、中文和英文，把每句话翻译成另外两种语言，还能区分说话人、录音和生成中文会议纪要。
+> English: Olá 翻译 (Olá Translate) is a free, open-source (AGPL-3.0) Mac app for live meeting translation between Portuguese, Chinese, and English, with speaker labels, recording, and AI meeting minutes in Chinese. It requires Apple silicon and macOS 13 or later.
+
+本文件对应 0.5.19 版，更新于 2026-12-27。
+
+**基本信息**
+
+- 开发者：gitmefive
+- 平台：只有 Mac，需要 Apple 芯片、macOS 13 或更新版本
+- 听通话或视频的声音：需要 macOS 14.2 或更新版本，不用装虚拟声卡
+- 界面语言：简体中文
+- 翻译语言：葡萄牙语、中文、英文互译
+- 价格：软件免费。语音识别要用 CreaDuck 积分；翻译和纪要可以用 CreaDuck 积分或自己的服务商
+- 许可：AGPL-3.0，附加署名要求见 `NOTICE`
+- 技术：Electron 和 JavaScript
+- 签名：没有 Apple 开发者签名和公证，第一次打开可能需要在“系统设置 > 隐私与安全性”里点“仍要打开”
+- 联系：business@creaduck.com
+
+**功能**
+
+- 三语对照（Live trilingual captions）：原话和两种译文逐句对齐，有三栏和对话两种样式
+- 收音（Audio input）：通话声音和麦克风可以同时听，也可以只听一路
+- 说话人（Speaker labels）：自动编号，可以改名和指定语言，只用于当前这场会议
+- 提高准确率（Custom vocabulary）：会议背景、关键词、术语表、搜狗词库
+- 会议纪要（Meeting minutes）：生成简体中文纪要，含要点、决定和待办表格
+- 录音和记录（Recording and transcripts）：默认存在本机的“文稿/Olá 翻译记录”
+- 悬浮条（Compact bar）：⌘J 收成细栏，只显示最新一句
+
+**模型和服务商**
+
+- 语音识别：只能用 CreaDuck，模型来自 Soniox
+- 翻译、会议纪要：默认用 CreaDuck。也可以用 DeepSeek、OpenAI、Anthropic、Google Gemini、OpenRouter 等服务商的密钥，或本机的 Ollama、LM Studio
+
+**限制**
+
+- 不登录 CreaDuck 不能识别和翻译
+- 不能离线使用，语音会发到网上识别
+- 不支持 Intel 芯片的 Mac、Windows 和手机
+- 只有葡语、中文、英文三种语言
+- 只显示文字，不朗读译文
+- 不会加入会议，也不是通话软件的插件
+
+## 文档
+
+- [README](https://raw.githubusercontent.com/bransoninbrazil/ola-translate/main/README.md): 介绍、下载和功能一览
+- [使用教程](https://raw.githubusercontent.com/bransoninbrazil/ola-translate/main/docs/TUTORIAL.md): 安装、权限、收音、说话人、纪要和快捷键
+- [常见问题](https://raw.githubusercontent.com/bransoninbrazil/ola-translate/main/docs/FAQ.md): 费用、系统要求、权限、隐私和故障
+- [更新记录](https://raw.githubusercontent.com/bransoninbrazil/ola-translate/main/CHANGELOG.md): 每个公开版本的改动
+- [全部说明](https://raw.githubusercontent.com/bransoninbrazil/ola-translate/main/llms-full.txt): README、教程、常见问题和更新记录合成的一个文件
+- [开发说明](https://raw.githubusercontent.com/bransoninbrazil/ola-translate/main/docs/DEVELOPMENT.md): 目录、编译、测试和打包
+
+## 下载
+
+- [最新版本](https://github.com/bransoninbrazil/ola-translate/releases/latest): dmg 安装包
+
+## Optional
+
+- [AI 编程说明](https://raw.githubusercontent.com/bransoninbrazil/ola-translate/main/AGENTS.md): 编译、目录和规则
+- [NOTICE](https://raw.githubusercontent.com/bransoninbrazil/ola-translate/main/NOTICE): 署名、名称使用和第三方组件
