@@ -4,6 +4,8 @@ Olá 翻译是一款免费开源的 Mac 会议翻译软件。它实时听写葡�
 
 **[到 gitmefive 商城免费获取 Olá 翻译](https://store.creaduck.com/app/?id=com.creaduck.ola)**，页面里有演示视频和界面截图。
 
+[看中文演示视频（1 分 35 秒）](https://github.com/bransoninbrazil/ola-translate/releases/download/v0.5.20/Ola-demo-zh.mp4)，从开会前写背景讲到会后出纪要。
+
 - **适合谁**：在葡语、中文、英文之间开会或通话的人，线上线下都能用。
 - **系统要求**：Apple 芯片的 Mac，macOS 13 或更新版本。要听通话里对方的声音，请用 macOS 14.2 或更新版本。
 - **当前版本**：0.5.20。界面为简体中文。
@@ -56,7 +58,7 @@ Olá 翻译是一款免费开源的 Mac 会议翻译软件。它实时听写葡�
 
 ## In English
 
-Olá 翻译 (Olá Translate) is a free, open-source (AGPL-3.0) Mac app for live meeting translation between Portuguese, Chinese, and English. It transcribes speech in all three languages, translates each sentence into the other two, labels speakers, records audio, and writes meeting minutes in Chinese. It requires an Apple silicon Mac with macOS 13 or later; capturing call audio needs macOS 14.2 or later. Speech recognition requires a CreaDuck account and credits. The interface is in Simplified Chinese. [Get it free on the gitmefive store](https://store.creaduck.com/app/?id=com.creaduck.ola).
+Olá 翻译 (Olá Translate) is a free, open-source (AGPL-3.0) Mac app for live meeting translation between Portuguese, Chinese, and English. It transcribes speech in all three languages, translates each sentence into the other two, labels speakers, records audio, and writes meeting minutes in Chinese. It requires an Apple silicon Mac with macOS 13 or later; capturing call audio needs macOS 14.2 or later. Speech recognition requires a CreaDuck account and credits. The interface is in Simplified Chinese. [Watch the demo video (Chinese, 1:35)](https://github.com/bransoninbrazil/ola-translate/releases/download/v0.5.20/Ola-demo-zh.mp4) or [get it free on the gitmefive store](https://store.creaduck.com/app/?id=com.creaduck.ola).
 
 ## 许可
 
