@@ -3,7 +3,7 @@
 > Olá 翻译是一款免费开源的 Mac 会议翻译软件，实时听写葡萄牙语、中文和英文，把每句话翻译成另外两种语言，还能区分说话人、录音和生成中文会议纪要。需要 Apple 芯片和 macOS 13 或更新版本。
 > English: Olá 翻译 (Olá Translate) is a free, open-source (AGPL-3.0) Mac app for live meeting translation between Portuguese, Chinese, and English, with speaker labels, recording, and AI meeting minutes in Chinese. It requires Apple silicon and macOS 13 or later.
 
-本文件把 README、使用教程、常见问题和更新记录合在一起，方便 AI 一次读完。对应 0.5.20 版，更新于 2027-01-01。
+本文件把 README、使用教程、常见问题和更新记录合在一起，方便 AI 一次读完。对应 0.5.20 版，更新于 2027-01-02。
 
 ---
 
@@ -12,6 +12,8 @@
 ## Olá 翻译
 
 Olá 翻译是一款免费开源的 Mac 会议翻译软件。它实时听写葡萄牙语、中文和英文，把每句话翻译成另外两种语言，三种文字逐句对齐，还能录音和生成会议纪要。
+
+**[到 gitmefive 商城免费获取 Olá 翻译](https://store.creaduck.com/app/?id=com.creaduck.ola)**，页面里有演示视频和界面截图。
 
 - **适合谁**：在葡语、中文、英文之间开会或通话的人，线上线下都能用。
 - **系统要求**：Apple 芯片的 Mac，macOS 13 或更新版本。要听通话里对方的声音，请用 macOS 14.2 或更新版本。
@@ -22,7 +24,7 @@ Olá 翻译是一款免费开源的 Mac 会议翻译软件。它实时听写葡�
 
 ### 下载和安装
 
-1. 到 [Releases](https://github.com/bransoninbrazil/ola-translate/releases/latest) 下载 dmg 安装包。
+1. 到 [gitmefive 商城的 Olá 翻译页面](https://store.creaduck.com/app/?id=com.creaduck.ola)免费获取 dmg 安装包。[GitHub Releases](https://github.com/bransoninbrazil/ola-translate/releases/latest) 也有同一个文件。
 2. 打开 dmg，把“Ola 翻译”拖进“应用程序”，再从“应用程序”里打开。
 3. 安装包没有 Apple 开发者签名和公证。第一次打开如果被 macOS 拦住，请到“系统设置 > 隐私与安全性”里点“仍要打开”。
 
@@ -36,7 +38,8 @@ Olá 翻译是一款免费开源的 Mac 会议翻译软件。它实时听写葡�
 
 - **三语对照**：葡语、中文、英文混着说都能识别，原话和两种译文排在一起，也可以换成对话样式。
 - **两路收音**：同时听通话里对方的声音和自己的麦克风，也可以只听一路。
-- **区分说话人**：自动编号，可以改名字，也可以指定这个人会说哪几种语言。
+- **区分说话人**：自动编号，可以改名字。
+- **选第一母语**：可以给每个说话人指定会说葡语、中文、英文中的哪几种，第一个是第一母语，识别会按这些语言来听。同一个人换着语言说也能识别。
 - **会议背景、关键词和术语表**：提前写好主题、人名和固定译法，识别和翻译会参考。
 - **会议纪要**：把这次的对话整理成中文纪要，包含要点、决定和待办表格。
 - **录音和文字记录**：保存在自己的电脑上，文件夹可以改。
@@ -64,7 +67,7 @@ Olá 翻译是一款免费开源的 Mac 会议翻译软件。它实时听写葡�
 
 ### In English
 
-Olá 翻译 (Olá Translate) is a free, open-source (AGPL-3.0) Mac app for live meeting translation between Portuguese, Chinese, and English. It transcribes speech in all three languages, translates each sentence into the other two, labels speakers, records audio, and writes meeting minutes in Chinese. It requires an Apple silicon Mac with macOS 13 or later; capturing call audio needs macOS 14.2 or later. Speech recognition requires a CreaDuck account and credits. The interface is in Simplified Chinese.
+Olá 翻译 (Olá Translate) is a free, open-source (AGPL-3.0) Mac app for live meeting translation between Portuguese, Chinese, and English. It transcribes speech in all three languages, translates each sentence into the other two, labels speakers, records audio, and writes meeting minutes in Chinese. It requires an Apple silicon Mac with macOS 13 or later; capturing call audio needs macOS 14.2 or later. Speech recognition requires a CreaDuck account and credits. The interface is in Simplified Chinese. [Get it free on the gitmefive store](https://store.creaduck.com/app/?id=com.creaduck.ola).
 
 ### 许可
 
@@ -143,7 +146,9 @@ Olá 只取系统声音，不保存屏幕画面。允许“屏幕与系统录音
 点一句话前面的彩色标签，可以：
 
 - 改成真名。
-- 选这个人会说的语言，先点的是第一母语。
+- 选这个人会说的语言：葡语、中文、英文可以选一种或几种，按点的顺序排，第一个是第一母语。
+
+选好语言后，识别会按这些语言来听，听得更准。同一个人一会儿说葡语、一会儿说中文，也能识别。如果听出的语言不在这个人会说的范围里，会按第一母语处理。翻译中途也可以改，不用停止。
 
 名字和语言只用于当前这场会议。点“新会议”、停止后清空字幕，或重新打开 Olá，就会从 1 重新编号。以前保存的记录不变。
 
@@ -185,7 +190,7 @@ Olá 只取系统声音，不保存屏幕画面。允许“屏幕与系统录音
 
 ### 更新和卸载
 
-**更新**：在“设置 > 服务”最下面点“检查更新”。装了 CREADUCK-API 会打开它的商城；没装的话，请到 [Releases](https://github.com/bransoninbrazil/ola-translate/releases/latest) 下载新版。
+**更新**：在“设置 > 服务”最下面点“检查更新”。装了 CREADUCK-API 会打开它的商城；没装的话，请到 [gitmefive 商城的 Olá 翻译页面](https://store.creaduck.com/app/?id=com.creaduck.ola)或 [GitHub Releases](https://github.com/bransoninbrazil/ola-translate/releases/latest) 下载新版。
 
 **卸载**：退出 Olá，把“Ola 翻译”拖进废纸篓。设置、密钥和词库还留在“资源库 > Application Support > Ola 翻译”里，记录和录音在“文稿/Olá 翻译记录”，不需要的话请自己删除。
 
@@ -201,7 +206,11 @@ Olá 只取系统声音，不保存屏幕画面。允许“屏幕与系统录音
 
 Olá 翻译是一款免费开源的 Mac 软件，实时听写葡萄牙语、中文和英文，并把每句话翻译成另外两种语言。它还能区分说话人、录音和生成中文会议纪要。
 
-### Olá 翻译收费吗？
+### 在哪里下载 Olá 翻译？
+
+在 [gitmefive 商城的 Olá 翻译页面](https://store.creaduck.com/app/?id=com.creaduck.ola)免费获取，页面里有演示视频和截图。[GitHub Releases](https://github.com/bransoninbrazil/ola-translate/releases/latest) 也有同一个安装包。
+
+## Olá 翻译收费吗？
 
 软件免费，AI 服务要用积分。语音识别只能用 CreaDuck，按收音时长扣积分。翻译和会议纪要默认也用 CreaDuck，可以换成自己的服务商，费用由那家收取。窗口里会显示每 10 分钟大约多少积分。
 
@@ -217,7 +226,11 @@ Olá 翻译是一款免费开源的 Mac 软件，实时听写葡萄牙语、中�
 
 支持葡萄牙语、中文和英文三种语言互译，三种混着说也能识别。暂时没有其他语言。译文里的中文是简体，葡语按巴西葡语处理。会议纪要只有简体中文。
 
-### 能翻译 WhatsApp、Zoom、Meet 或 Teams 的通话吗？
+### 同一个人会说几种语言，能识别吗？
+
+能。点这个人的说话人标签，按顺序选会说的语言，第一个是第一母语。可选的只有葡语、中文和英文。识别会按选好的语言来听；听出的语言不在范围里时，按第一母语处理。这个设置只用于当前这场会议，不会保存到下一场。
+
+## 能翻译 WhatsApp、Zoom、Meet 或 Teams 的通话吗？
 
 能。Olá 翻译听的是电脑播放的声音，不需要在通话软件里装插件，也不会加入会议。收音来源选“通话 + 麦克风”或“仅通话声音”。
 

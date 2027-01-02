@@ -65,7 +65,9 @@ Olá 只取系统声音，不保存屏幕画面。允许“屏幕与系统录音
 点一句话前面的彩色标签，可以：
 
 - 改成真名。
-- 选这个人会说的语言，先点的是第一母语。
+- 选这个人会说的语言：葡语、中文、英文可以选一种或几种，按点的顺序排，第一个是第一母语。
+
+选好语言后，识别会按这些语言来听，听得更准。同一个人一会儿说葡语、一会儿说中文，也能识别。如果听出的语言不在这个人会说的范围里，会按第一母语处理。翻译中途也可以改，不用停止。
 
 名字和语言只用于当前这场会议。点“新会议”、停止后清空字幕，或重新打开 Olá，就会从 1 重新编号。以前保存的记录不变。
 
@@ -107,6 +109,6 @@ Olá 只取系统声音，不保存屏幕画面。允许“屏幕与系统录音
 
 ## 更新和卸载
 
-**更新**：在“设置 > 服务”最下面点“检查更新”。装了 CREADUCK-API 会打开它的商城；没装的话，请到 [Releases](https://github.com/bransoninbrazil/ola-translate/releases/latest) 下载新版。
+**更新**：在“设置 > 服务”最下面点“检查更新”。装了 CREADUCK-API 会打开它的商城；没装的话，请到 [gitmefive 商城的 Olá 翻译页面](https://store.creaduck.com/app/?id=com.creaduck.ola)或 [GitHub Releases](https://github.com/bransoninbrazil/ola-translate/releases/latest) 下载新版。
 
 **卸载**：退出 Olá，把“Ola 翻译”拖进废纸篓。设置、密钥和词库还留在“资源库 > Application Support > Ola 翻译”里，记录和录音在“文稿/Olá 翻译记录”，不需要的话请自己删除。
