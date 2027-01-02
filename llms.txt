@@ -68,6 +68,7 @@
 - [gitmefive 商城的 Olá 翻译页面](https://store.creaduck.com/app/?id=com.creaduck.ola): 免费获取 dmg 安装包，有演示视频和截图
 - [GitHub Releases](https://github.com/bransoninbrazil/ola-translate/releases/latest): 同一个 dmg 安装包
 - [中文演示视频](https://github.com/bransoninbrazil/ola-translate/releases/download/v0.5.20/Ola-demo-zh.mp4): 1 分 35 秒，mp4
+- [英文演示视频（Demo video in English）](https://github.com/bransoninbrazil/ola-translate/releases/download/v0.5.20/Ola-demo-en.mp4): 1 分 25 秒，mp4，英文旁白和字幕，画面是软件的中文界面（English narration and subtitles; the app interface shown is in Chinese）
 
 ## Optional
 

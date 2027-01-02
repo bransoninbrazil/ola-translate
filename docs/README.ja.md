@@ -6,6 +6,8 @@ Olá Translate は、会議をリアルタイムで翻訳する無料のオー�
 
 **[gitmefive ストアで Olá Translate を無料で入手](https://store.creaduck.com/app/?id=com.creaduck.ola)**
 
+[デモ動画を見る（英語、1 分 25 秒。画面のアプリは中国語表示）](https://github.com/bransoninbrazil/ola-translate/releases/download/v0.5.20/Ola-demo-en.mp4)
+
 [デモ動画を見る（中国語、1 分 35 秒）](https://github.com/bransoninbrazil/ola-translate/releases/download/v0.5.20/Ola-demo-zh.mp4)
 
 - **対象**：ポルトガル語、中国語、英語の間で会議や通話をする方。オンラインでも対面でも使えます。

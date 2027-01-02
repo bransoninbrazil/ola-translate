@@ -6,6 +6,8 @@ Olá Translate est une app Mac gratuite et open source qui traduit les réunions
 
 **[Obtenir Olá Translate gratuitement sur la boutique gitmefive](https://store.creaduck.com/app/?id=com.creaduck.ola)**
 
+[Voir la vidéo de démonstration en anglais (1 min 25 s ; l'interface montrée est en chinois)](https://github.com/bransoninbrazil/ola-translate/releases/download/v0.5.20/Ola-demo-en.mp4)
+
 [Voir la vidéo de démonstration en chinois (1 min 35 s)](https://github.com/bransoninbrazil/ola-translate/releases/download/v0.5.20/Ola-demo-zh.mp4)
 
 - **Pour qui** : Les personnes qui ont des réunions ou des appels entre portugais, chinois et anglais, en ligne ou sur place.

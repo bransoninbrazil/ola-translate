@@ -6,6 +6,8 @@ O Olá Translate é um app gratuito e de código aberto para Mac que traduz reun
 
 **[Baixe Olá Translate de graça na loja gitmefive](https://store.creaduck.com/app/?id=com.creaduck.ola)**
 
+[Assista ao vídeo de demonstração em inglês (1 min 25 s; mostra a interface em chinês)](https://github.com/bransoninbrazil/ola-translate/releases/download/v0.5.20/Ola-demo-en.mp4)
+
 [Assista ao vídeo de demonstração em chinês (1 min 35 s)](https://github.com/bransoninbrazil/ola-translate/releases/download/v0.5.20/Ola-demo-zh.mp4)
 
 - **Para quem é**: Quem faz reuniões ou ligações entre português, chinês e inglês, online ou presencialmente.

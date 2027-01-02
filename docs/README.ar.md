@@ -8,6 +8,8 @@
 
 **[احصل على Olá Translate مجانًا من متجر gitmefive](https://store.creaduck.com/app/?id=com.creaduck.ola)**
 
+[شاهد الفيديو التوضيحي بالإنجليزية (دقيقة و25 ثانية، وتظهر فيه واجهة التطبيق بالصينية)](https://github.com/bransoninbrazil/ola-translate/releases/download/v0.5.20/Ola-demo-en.mp4)
+
 [شاهد الفيديو التوضيحي بالصينية (دقيقة و35 ثانية)](https://github.com/bransoninbrazil/ola-translate/releases/download/v0.5.20/Ola-demo-zh.mp4)
 
 - **لمن هذا التطبيق**: من يعقدون اجتماعات أو مكالمات بين البرتغالية والصينية والإنجليزية، عبر الإنترنت أو حضوريًا.

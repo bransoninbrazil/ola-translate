@@ -6,6 +6,8 @@ Olá 翻譯是一款免費開源的 Mac 會議翻譯軟體。它即時聽寫葡�
 
 **[到 gitmefive 商城免費取得 Olá 翻譯](https://store.creaduck.com/app/?id=com.creaduck.ola)**
 
+[看英文示範影片（1 分 25 秒，英文旁白和字幕，畫面是軟體的中文介面）](https://github.com/bransoninbrazil/ola-translate/releases/download/v0.5.20/Ola-demo-en.mp4)
+
 [看中文示範影片（1 分 35 秒）](https://github.com/bransoninbrazil/ola-translate/releases/download/v0.5.20/Ola-demo-zh.mp4)
 
 - **適合誰**：在葡語、中文、英文之間開會或通話的人，線上線下都能用。

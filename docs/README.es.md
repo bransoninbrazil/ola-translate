@@ -6,6 +6,8 @@ Olá Translate es una app gratuita y de código abierto para Mac que traduce reu
 
 **[Consigue Olá Translate gratis en la tienda gitmefive](https://store.creaduck.com/app/?id=com.creaduck.ola)**
 
+[Ver el vídeo de demostración en inglés (1 min 25 s; muestra la interfaz en chino)](https://github.com/bransoninbrazil/ola-translate/releases/download/v0.5.20/Ola-demo-en.mp4)
+
 [Ver el vídeo de demostración en chino (1 min 35 s)](https://github.com/bransoninbrazil/ola-translate/releases/download/v0.5.20/Ola-demo-zh.mp4)
 
 - **Para quién es**: Personas que tienen reuniones o llamadas entre portugués, chino e inglés, en línea o en persona.

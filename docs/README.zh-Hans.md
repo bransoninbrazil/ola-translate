@@ -8,6 +8,8 @@ Olá 翻译是一款免费开源的 Mac 会议翻译软件。它实时听写葡�
 
 [看中文演示视频（1 分 35 秒）](https://github.com/bransoninbrazil/ola-translate/releases/download/v0.5.20/Ola-demo-zh.mp4)，从开会前写背景讲到会后出纪要。
 
+[看英文演示视频（1 分 25 秒）](https://github.com/bransoninbrazil/ola-translate/releases/download/v0.5.20/Ola-demo-en.mp4)，英文旁白和字幕，画面是软件的中文界面。
+
 - **适合谁**：在葡语、中文、英文之间开会或通话的人，线上线下都能用。
 - **系统要求**：Apple 芯片的 Mac，macOS 13 或更新版本。要听通话里对方的声音，请用 macOS 14.2 或更新版本。
 - **当前版本**：0.5.20。界面为简体中文。
