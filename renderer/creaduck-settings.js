@@ -1,4 +1,4 @@
-// CreaDuckKit 1.13.0 设置页组件（浏览器 / Electron 渲染进程，无依赖）
+// CreaDuckKit 1.15.2 设置页组件（浏览器 / Electron 渲染进程，无依赖）
 // 统一排版：① CreaDuck 账号（最上，一键登录）② 版本 ③ 每一步一个分组，直接展开：
 //           用哪个（CreaDuck / 其他服务商）→ 按厂商（最多 3 家，三列对齐）→ 全部模型
 // 数据来自主进程 kit.snapshot({ plans, plan, selections })；每次打开设置先 kit.refresh()，以中转站实时目录为准。

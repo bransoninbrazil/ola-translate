@@ -60,9 +60,9 @@ node tests/creaduck-harness.js "$PWD"   # 第二个终端
 | `renderer/ola.js`、`renderer/marks.js` | 外观、提示、示例对话和图标 |
 | `renderer/pcm-worklet.js` | 把声音转成 16 kHz PCM |
 | `lib/vocab.js` | 词库：读取搜狗 `.bin`、`.scel` 和文本 |
-| `lib/creaduck-*.js`、`renderer/creaduck-settings.*` | CreaDuckKit 1.13.0：登录、积分和模型 |
+| `lib/creaduck-*.js`、`renderer/creaduck-settings.*` | CreaDuckKit 1.15.2：登录、积分和模型 |
 | `lib/induction.js` | Induction 1.1.2：让 CREADUCK-API 认出软件 |
-| `lib/charter.js`、`charter.json` | Charter 1.2.2：署名、许可和第一次打开时的同意 |
+| `lib/charter.js`、`charter.json` | Charter 1.2.3：署名、许可和第一次打开时的同意 |
 | `lib/adslot-main.js`、`renderer/adslot.js` | Adslot 1.2.1：广告位，目前关着 |
 | `legal/`、`NOTICE` | 法律文件和署名要求 |
 | `creaduck-ai.json` | 软件用到哪些 AI |

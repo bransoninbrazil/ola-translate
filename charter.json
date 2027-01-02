@@ -3,7 +3,7 @@
   "app": {
     "id": "com.creaduck.ola",
     "name": "Olá 翻译",
-    "version": "0.5.19"
+    "version": "0.5.20"
   },
   "channel": "gitmefive",
   "roles": {

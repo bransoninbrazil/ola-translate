@@ -3,7 +3,7 @@
 > Olá 翻译是一款免费开源的 Mac 会议翻译软件，实时听写葡萄牙语、中文和英文，把每句话翻译成另外两种语言，还能区分说话人、录音和生成中文会议纪要。需要 Apple 芯片和 macOS 13 或更新版本。
 > English: Olá 翻译 (Olá Translate) is a free, open-source (AGPL-3.0) Mac app for live meeting translation between Portuguese, Chinese, and English, with speaker labels, recording, and AI meeting minutes in Chinese. It requires Apple silicon and macOS 13 or later.
 
-本文件把 README、使用教程、常见问题和更新记录合在一起，方便 AI 一次读完。对应 0.5.19 版，更新于 2026-12-27。
+本文件把 README、使用教程、常见问题和更新记录合在一起，方便 AI 一次读完。对应 0.5.20 版，更新于 2027-01-01。
 
 ---
 
@@ -15,7 +15,7 @@ Olá 翻译是一款免费开源的 Mac 会议翻译软件。它实时听写葡�
 
 - **适合谁**：在葡语、中文、英文之间开会或通话的人，线上线下都能用。
 - **系统要求**：Apple 芯片的 Mac，macOS 13 或更新版本。要听通话里对方的声音，请用 macOS 14.2 或更新版本。
-- **当前版本**：0.5.19。界面为简体中文。
+- **当前版本**：0.5.20。界面为简体中文。
 - **费用**：软件免费。语音识别要登录 CreaDuck 账号并使用积分；翻译和会议纪要默认也用积分，可以换成自己的服务商。
 - **许可**：源代码以 AGPL-3.0 公开，附加的署名要求见 [NOTICE](https://github.com/bransoninbrazil/ola-translate/blob/main/NOTICE)。
 - **开发者**：gitmefive。
@@ -28,7 +28,7 @@ Olá 翻译是一款免费开源的 Mac 会议翻译软件。它实时听写葡�
 
 | 版本 | 大小 | SHA-256 |
 |---|---|---|
-| 0.5.19 | 131,974,462 字节 | `0a86df670bf27902bf60d1af6222c967afbafb09906b5a3ad9c764ebfc533f72` |
+| 0.5.20 | 131,981,433 字节 | `4b96d931e51c7496850b4d1b78b448e77752bd2ab6d717a885fa5a01f4759e2d` |
 
 也可以[从源码编译](https://github.com/bransoninbrazil/ola-translate/blob/main/docs/DEVELOPMENT.md)。
 
@@ -78,7 +78,7 @@ AGPL-3.0，全文见 [LICENSE](https://github.com/bransoninbrazil/ola-translate/
 
 ## Olá 翻译使用教程
 
-适用版本：0.5.19。没找到答案可以看[常见问题](https://github.com/bransoninbrazil/ola-translate/blob/main/docs/FAQ.md)。
+适用版本：0.5.20。没找到答案可以看[常见问题](https://github.com/bransoninbrazil/ola-translate/blob/main/docs/FAQ.md)。
 
 ### 第一次使用
 
@@ -195,7 +195,7 @@ Olá 只取系统声音，不保存屏幕画面。允许“屏幕与系统录音
 
 ## Olá 翻译常见问题
 
-适用版本：0.5.19。一步一步的用法见[使用教程](https://github.com/bransoninbrazil/ola-translate/blob/main/docs/TUTORIAL.md)。
+适用版本：0.5.20。一步一步的用法见[使用教程](https://github.com/bransoninbrazil/ola-translate/blob/main/docs/TUTORIAL.md)。
 
 ### Olá 翻译是什么？
 
@@ -274,6 +274,12 @@ macOS 把录制系统声音和录制屏幕放在同一项权限里。Olá 翻译
 来源：https://github.com/bransoninbrazil/ola-translate/blob/main/CHANGELOG.md
 
 ## 更新记录
+
+### 0.5.20（2027-01-01）
+
+- 修正翻译和会议纪要选用自己的 Anthropic 密钥时连不上的问题。
+- 第一次打开时的同意窗口会按文字多少调整高度，内容不会被截断。
+- 更新登录、模型和署名用的共用模块。
 
 ### 0.5.19（2026-12-27）
 

@@ -1,13 +1,13 @@
 {
   "version": 1,
   "app": "com.creaduck.ola",
-  "scannedAt": "2026-12-27T03:48:31.766Z",
+  "scannedAt": "2027-01-01T18:31:20.353Z",
   "ai": [
     {
       "need": "chat",
       "route": "creaduck",
       "where": [
-        "main.js:463"
+        "main.js:469"
       ],
       "note": "会议纪要"
     },
@@ -15,7 +15,7 @@
       "need": "translate",
       "route": "creaduck",
       "where": [
-        "main.js:733"
+        "main.js:745"
       ],
       "note": "逐句翻译"
     },
@@ -23,12 +23,19 @@
       "need": "sttRealtime",
       "route": "creaduck",
       "where": [
-        "main.js:617"
+        "main.js:625"
       ],
       "note": "实时识别，只用 Soniox 的模型，经中转站"
     }
   ],
   "other": [],
+  "ui": {
+    "account": true,
+    "models": true,
+    "where": [
+      "renderer/renderer.js:1218"
+    ]
+  },
   "audit": {
     "checkedAt": "2026-12-27T03:50:51.716Z",
     "ok": true,

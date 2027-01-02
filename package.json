@@ -1,7 +1,7 @@
 {
   "name": "ola-pt-live",
   "productName": "Ola 翻译",
-  "version": "0.5.19",
+  "version": "0.5.20",
   "description": "Olá · 葡语实时翻译 · 三语会议字幕",
   "main": "main.js",
   "scripts": {
@@ -34,12 +34,13 @@
         "NSAudioCaptureUsageDescription": "需要系统音频来听通话/会议里对方的声音并实时翻译。",
         "NSScreenCaptureUsageDescription": "系统音频采集需要此权限。",
         "CFBundleDisplayName": "Olá 翻译",
-        "CreaDuckKit": "1.13.0",
+        "CreaDuckKit": "1.15.2",
         "CreaDuckInduction": "1.1.2",
         "LSUIElement": true,
-        "CreaDuckCharter": "1.2.2",
-        "CreaDuckCharterSHA256": "f40ef004181503f0e85f8395eff9f0cf7cdf30d66db53ddf3379cbf8a25792b3",
-        "CreaDuckAdslot": "1.2.1"
+        "CreaDuckCharter": "1.2.3",
+        "CreaDuckCharterSHA256": "4fe52bc2974e99f344d0afbd0204f283679ccb63b0739f50b9e560cad16d3cf6",
+        "CreaDuckAdslot": "1.2.1",
+        "CreaDuckCharterVariant": "B"
       },
       "icon": "build/icon.icns"
     },
@@ -68,5 +69,5 @@
       "NOTICE"
     ]
   },
-  "charterSha256": "f40ef004181503f0e85f8395eff9f0cf7cdf30d66db53ddf3379cbf8a25792b3"
+  "charterSha256": "4fe52bc2974e99f344d0afbd0204f283679ccb63b0739f50b9e560cad16d3cf6"
 }

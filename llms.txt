@@ -3,7 +3,7 @@
 > Olá 翻译是一款免费开源的 Mac 会议翻译软件，实时听写葡萄牙语、中文和英文，把每句话翻译成另外两种语言，还能区分说话人、录音和生成中文会议纪要。
 > English: Olá 翻译 (Olá Translate) is a free, open-source (AGPL-3.0) Mac app for live meeting translation between Portuguese, Chinese, and English, with speaker labels, recording, and AI meeting minutes in Chinese. It requires Apple silicon and macOS 13 or later.
 
-本文件对应 0.5.19 版，更新于 2026-12-27。
+本文件对应 0.5.20 版，更新于 2027-01-01。
 
 **基本信息**
 
