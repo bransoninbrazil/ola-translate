@@ -46,7 +46,17 @@
 
 ## 文档
 
-- [README](https://raw.githubusercontent.com/bransoninbrazil/ola-translate/main/README.md): 介绍、下载和功能一览
+- [README（英文）](https://raw.githubusercontent.com/bransoninbrazil/ola-translate/main/README.md): Introduction, download and features in English
+- [README（简体中文）](https://raw.githubusercontent.com/bransoninbrazil/ola-translate/main/docs/README.zh-Hans.md): 介绍、下载和功能一览
+- [README（繁體中文）](https://raw.githubusercontent.com/bransoninbrazil/ola-translate/main/docs/README.zh-Hant.md): 介紹、下載和功能一覽
+- [README（Español）](https://raw.githubusercontent.com/bransoninbrazil/ola-translate/main/docs/README.es.md): Presentación, descarga y funciones
+- [README（Português）](https://raw.githubusercontent.com/bransoninbrazil/ola-translate/main/docs/README.pt.md): Apresentação, download e funções
+- [README（Français）](https://raw.githubusercontent.com/bransoninbrazil/ola-translate/main/docs/README.fr.md): Présentation, téléchargement et fonctions
+- [README（Deutsch）](https://raw.githubusercontent.com/bransoninbrazil/ola-translate/main/docs/README.de.md): Überblick, Download und Funktionen
+- [README（Italiano）](https://raw.githubusercontent.com/bransoninbrazil/ola-translate/main/docs/README.it.md): Presentazione, download e funzioni
+- [README（日本語）](https://raw.githubusercontent.com/bransoninbrazil/ola-translate/main/docs/README.ja.md): 概要、ダウンロード、機能
+- [README（한국어）](https://raw.githubusercontent.com/bransoninbrazil/ola-translate/main/docs/README.ko.md): 소개, 다운로드, 주요 기능
+- [README（العربية）](https://raw.githubusercontent.com/bransoninbrazil/ola-translate/main/docs/README.ar.md): نظرة عامة والتنزيل والميزات
 - [使用教程](https://raw.githubusercontent.com/bransoninbrazil/ola-translate/main/docs/TUTORIAL.md): 安装、权限、收音、说话人、纪要和快捷键
 - [常见问题](https://raw.githubusercontent.com/bransoninbrazil/ola-translate/main/docs/FAQ.md): 费用、系统要求、权限、隐私和故障
 - [更新记录](https://raw.githubusercontent.com/bransoninbrazil/ola-translate/main/CHANGELOG.md): 每个公开版本的改动

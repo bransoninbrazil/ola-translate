@@ -35,4 +35,5 @@ npm run dmg                          # 生成 dmg，在 dist/
 - 测试和例子只用虚构的人名、公司和对话。
 - 密钥、`config.json`、词库、会议记录和录音不进仓库。
 - 修改版要遵守 [NOTICE](NOTICE)：保留署名，标明改过，换名称和图标。
-- 发布新版要一起更新 README、`docs/TUTORIAL.md`、`docs/FAQ.md`、`CHANGELOG.md` 和 `llms.txt`。`llms-full.txt`、`codemeta.json`、`CITATION.cff` 根据它们生成。
+- README 有 11 种语言：根目录 `README.md` 是英文，其余在 `docs/README.语言代码.md`。简体中文那份是内容准本，改了内容、版本号或校验值，其他 10 种要在同一次提交里一起改。
+- 发布新版要一起更新 11 份 README、`docs/TUTORIAL.md`、`docs/FAQ.md`、`CHANGELOG.md` 和 `llms.txt`。`llms-full.txt`、`codemeta.json`、`CITATION.cff` 根据它们生成。

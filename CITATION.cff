@@ -6,7 +6,7 @@ abstract: "Olá 翻译 (Olá Translate) is a free, open-source (AGPL-3.0) Mac ap
 authors:
   - name: "gitmefive"
 version: "0.5.20"
-date-released: 2027-01-01
+date-released: 2027-01-02
 license: AGPL-3.0
 repository-code: "https://github.com/bransoninbrazil/ola-translate"
 keywords:
