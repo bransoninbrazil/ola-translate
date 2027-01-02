@@ -18,7 +18,7 @@ Olá 翻譯是一款免費開源的 Mac 會議翻譯軟體。它即時聽寫葡�
 
 ## 下載與安裝
 
-1. 到 [gitmefive 商城的 Olá 翻譯 頁面](https://store.creaduck.com/app/?id=com.creaduck.ola)取得 dmg 安裝檔。[GitHub Releases](https://github.com/bransoninbrazil/ola-translate/releases/latest) 也有同一個檔案。
+1. 到 [gitmefive 商城的 Olá 翻譯頁面](https://store.creaduck.com/app/?id=com.creaduck.ola)取得 dmg 安裝檔。[GitHub Releases](https://github.com/bransoninbrazil/ola-translate/releases/latest) 也有同一個檔案。
 2. 打開 dmg，把 **Ola 翻译** 拖進「應用程式」，再從「應用程式」裡打開。
 3. 安裝檔沒有 Apple 開發者簽章和公證。第一次打開如果被 macOS 擋住，請到「系統設定 > 隱私權與安全性」按「**強制打開**」。
 
